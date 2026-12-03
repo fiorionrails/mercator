@@ -1,0 +1,28 @@
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+config.json
+config.*.json
+!config.example.json
+
+# Saídas locais e gravações
+/recordings/
+/logs/
+/state/
+/samples/
+*.log
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Docs
+
+docs/private/

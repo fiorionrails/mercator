@@ -1,0 +1,10 @@
+{
+  "storage_volume": null,
+  "camera_frame_rate": 15,
+  "segment_seconds": 300,
+  "min_free_gb": 30,
+  "max_recording_gb": 400,
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "vlc": null
+}
